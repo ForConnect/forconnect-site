@@ -20,6 +20,65 @@ export const SITE_URL = 'https://forconnect.nl';
 
 export const posts: Post[] = [
   {
+    slug: 'feestdagen-en-jaarwisseling-telefoon',
+    title: 'Feestdagen en jaarwisseling: wie neemt de telefoon op in uw praktijk?',
+    description:
+      'Rond de feestdagen is de praktijk dicht of dun bezet, terwijl patiënten gewoon bellen. Lees hoe u bereikbaar blijft zonder dat uw team doorwerkt.',
+    date: '2026-11-25',
+    readMinutes: 3,
+    image: '/blog/feestdagen-telefoon.jpg',
+    imageAlt: 'Lege fysiopraktijk met kerstversiering terwijl de ForConnect assistent de telefoon opneemt',
+    intro: [
+      'December is een drukke maand, ook voor uw telefoon. Patiënten willen nog snel een afspraak vóór de feestdagen, melden zich af of hebben ineens een klacht.',
+      'Tegelijk is uw team met vakantie, is de praktijk een paar dagen dicht of staat er maar één persoon aan de balie.',
+    ],
+    sections: [
+      {
+        heading: 'Waarom de feestdagen lastig zijn',
+        bullets: [
+          'De praktijk is dicht of korter open rond Kerst en Nieuwjaar.',
+          'Collega’s en baliemedewerkers hebben vakantie.',
+          'In de winter komen er extra afmeldingen en ziekmeldingen bij.',
+          'Patiënten bellen toch, ook als niemand er is.',
+        ],
+      },
+      {
+        heading: 'Wat gebeurt er met die telefoontjes?',
+        paragraphs: [
+          'Een beller die niemand krijgt, belt vaak gewoon de volgende praktijk. En wie een voicemail krijgt, weet niet of er iemand terugbelt en wanneer.',
+          'U merkt dat nooit, want een beller die afhaakt laat geen spoor achter. Na de feestdagen begint u dan met minder nieuwe patiënten dan u had kunnen hebben.',
+        ],
+      },
+      {
+        heading: 'Zo helpt de assistent',
+        paragraphs: [
+          'De digitale assistent van ForConnect neemt op wanneer niemand kan opnemen, ook op dagen dat de praktijk dicht is. Zij praat vriendelijk met de beller en:',
+        ],
+        bullets: [
+          'beantwoordt vragen, bijvoorbeeld over openingstijden rond de feestdagen',
+          'verzamelt de gegevens voor een nieuwe afspraak',
+          'verwerkt afmeldingen en wijzigingen, zodat u de patiënt niet hoeft terug te bellen',
+          'laat de beller weten dat de praktijk contact opneemt zodra het kan',
+        ],
+      },
+      {
+        heading: 'Uw team kan echt vrij zijn',
+        paragraphs: [
+          'Alle gesprekken komen per e-mail binnen, met de reden van het telefoontje en de gegevens van de beller. U ziet in één oogopslag wie prioriteit heeft.',
+          'Na de feestdagen pakt u alles rustig op, in plaats van dat u tijdens uw vakantie de voicemail afluistert.',
+        ],
+      },
+      {
+        heading: 'Een vraag om mee te nemen',
+        paragraphs: [
+          'Hoeveel mensen belden vorig jaar tussen Kerst en Nieuwjaar bij u aan en kregen niemand aan de lijn? U weet het niet. Met een assistent die opneemt, mist u niemand.',
+        ],
+      },
+    ],
+    closing:
+      'Wilt u vóór de feestdagen bereikbaar zijn? Neem vrijblijvend contact met ons op, dan regelen wij het op tijd.',
+  },
+  {
     slug: 'patienten-die-geen-nederlands-spreken',
     title: 'Klinkt praktisch, maar veel van mijn patiënten spreken geen Nederlands',
     description:
