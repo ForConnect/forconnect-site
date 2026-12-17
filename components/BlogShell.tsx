@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import React from 'react';
 import NeuralNet from '@/components/NeuralNet';
+import LegalFooter from '@/components/LegalFooter';
 
 const links = [
   { label: 'Home', href: '/' },
@@ -68,7 +69,7 @@ export default function BlogShell({ children }: { children: React.ReactNode }) {
         <footer className="mt-24 border-t border-gray-800 pt-6 text-xs text-gray-500">
           <p className="font-semibold text-white mb-1">ForConnect</p>
           <p>Gemaakt voor fysiopraktijken in Nederland.</p>
-          <p className="mt-1">KVK: 42126595 · +31 6 34 48 37 01</p>
+          <LegalFooter />
           <p className="mt-4">&copy; 2026 ForConnect. Alle rechten voorbehouden.</p>
         </footer>
       </div>
