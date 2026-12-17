@@ -236,7 +236,7 @@ export default function HomePage() {
             </div>
 
             <div className="mt-3 text-sm text-gray-400">
-              ✓ Actief sinds 2023
+              ✓ {lang === 'nl' ? 'Ervaring sinds 2023' : 'Experience since 2023'}
             </div>
             <div className="w-fit space-y-5">
             <h1 className="text-4xl lg:text-5xl font-bold tracking-[0.03em] leading-[1.15]">
@@ -589,7 +589,7 @@ export default function HomePage() {
                   <div className="space-y-2 text-xs text-gray-400">
                     <div className="flex items-center gap-2">
                       <span className="text-[#00F0FF]">&#x2713;</span>
-                      <span>{lang === 'nl' ? 'Actief sinds 2023' : 'Active since 2023'}</span>
+                      <span>{lang === 'nl' ? 'Ervaring sinds 2023' : 'Experience since 2023'}</span>
                     </div>
 
 
@@ -626,7 +626,7 @@ export default function HomePage() {
               <p className="font-semibold text-white mb-1">ForConnect</p>
               <p>{t.footerTagline}</p>
               <p className="text-xs text-gray-500 mt-1">
-                Actief sinds 2023
+                {lang === 'nl' ? 'Ervaring sinds 2023' : 'Experience since 2023'}
               </p>
               <LegalFooter color="#6b7280" />
             </div>

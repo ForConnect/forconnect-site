@@ -813,7 +813,7 @@ export default function BeautyPage() {
                   <span>📍</span> Actief in Nederland en België
                 </div>
                 {[
-                  "Actief sinds 2023",
+                  "Ervaring sinds 2023",
                   "14 dagen gratis proberen",
                 ].map((item) => (
                   <div key={item} style={{ display: "flex", alignItems: "center", gap: "8px", fontSize: "13px", color: textBody, marginBottom: "6px" }}>

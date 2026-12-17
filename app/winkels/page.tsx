@@ -285,7 +285,7 @@ export default function WinkelsPage() {
               <span style={{ width: 8, height: 8, borderRadius: 8, background: CYAN, display: "inline-block" }} />
               AI Telefoonassistent voor Winkels
             </span>
-            <div style={{ color: MUTED, fontSize: 15, margin: "0 0 16px" }}>&#10003; Actief sinds 2023</div>
+            <div style={{ color: MUTED, fontSize: 15, margin: "0 0 16px" }}>&#10003; Ervaring sinds 2023</div>
             <h1 className="fc-h1" style={{ fontSize: 56, lineHeight: 1.08, fontWeight: 800, margin: "0 0 18px" }}>
               Uw persoonlijke telefoonassistent.
             </h1>
@@ -672,7 +672,7 @@ export default function WinkelsPage() {
               <p style={{ color: MUTED, fontSize: 13, lineHeight: 1.7, margin: "14px 0 0" }}>
                 24/7 beschikbaar - Actief in Nederland en België
                 <br />
-                &#10003; Actief sinds 2023 &#10003; 14 dagen
+                &#10003; Ervaring sinds 2023 &#10003; 14 dagen
                 gratis proberen
               </p>
               <div style={{ display: "flex", gap: 16, marginTop: "auto", paddingTop: 12, fontSize: 14 }}>
@@ -725,7 +725,7 @@ export default function WinkelsPage() {
           <div>
             <div style={{ color: TEXT, fontWeight: 700, fontSize: 15 }}>ForConnect</div>
             <div>Gemaakt voor winkels in Nederland.</div>
-            <div>Actief sinds 2023</div>
+            <div>Ervaring sinds 2023</div>
             <LegalFooter color={MUTED} />
             <div style={{ marginTop: 14 }}>&copy; 2026 ForConnect. Alle rechten voorbehouden.</div>
           </div>
