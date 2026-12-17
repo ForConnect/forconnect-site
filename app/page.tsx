@@ -538,7 +538,7 @@ export default function HomePage() {
                 <input type="email" name="email" required placeholder={t.form.email} className="w-full p-3 bg-[#0B1220] border border-gray-700 rounded-xl" />
                 <input type="tel" name="phone" placeholder={t.form.phone} className="w-full p-3 bg-[#0B1220] border border-gray-700 rounded-xl" />
                 <textarea name="message" placeholder={t.form.messagePlaceholder} className="w-full p-3 bg-[#0B1220] border border-gray-700 rounded-xl h-24" />
-                <FormPrivacyNote />
+                <FormPrivacyNote lang={lang === 'nl' ? 'nl' : 'en'} />
                 <button type="submit" className="w-full px-4 py-3 bg-[#00F0FF] text-[#020617] rounded-full font-semibold">{t.form.submit}</button>
                 <div className="relative flex-1 min-h-[200px] rounded-xl overflow-hidden border border-cyan-500/20">
                   <img src="/contact-foto.jpg" alt="Fysiotherapeut in gesprek met patient" className="absolute inset-0 w-full h-full object-cover" />

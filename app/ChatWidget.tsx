@@ -131,6 +131,10 @@ export default function ChatWidget() {
             <div ref={endRef} />
           </div>
 
+          <p className="bg-[#071329] px-4 pt-2 text-xs text-cyan-100/60">
+            Uw berichten worden verwerkt om uw vraag te beantwoorden. Zie onze{" "}
+            <a href="/privacy" className="underline">privacyverklaring</a>.
+          </p>
           <form
             onSubmit={send}
             className="flex gap-2 border-t border-cyan-400/20 bg-[#071329] p-3"
