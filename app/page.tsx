@@ -238,8 +238,8 @@ export default function HomePage() {
             <div className="mt-3 text-sm text-gray-400">
               ✓ Actief sinds 2023
             </div>
-            <div className="w-fit space-y-5">
-            <h1 className="text-4xl lg:text-5xl font-bold tracking-[0.03em] leading-[1.15]">
+            <div className="w-full max-w-[700px] space-y-5">
+            <h1 className="text-4xl lg:text-6xl font-bold tracking-[0.03em] leading-[1.15]">
               {lang === 'nl'
                 ? <>{t.heroTitle.split(' ').slice(0, -1).join(' ')}<br />{t.heroTitle.split(' ').slice(-1)[0]}</>
                 : t.heroTitle}
@@ -260,7 +260,7 @@ export default function HomePage() {
             </div>
             </div>
           </div>
-          <div className="flex flex-col items-center md:items-start md:justify-self-end md:w-[420px] mt-10 md:mt-0">
+          <div className="flex flex-col items-center md:items-start md:justify-self-end md:w-[420px] lg:w-[480px] mt-10 md:mt-0">
             <div className="p-6 rounded-3xl bg-[#020617]/70 border border-gray-800 w-full h-[300px] flex flex-col justify-between shadow-[0_0_25px_#00F0FF22]">
               <div>
                 <div className="text-xs text-gray-400 mb-4">Live AI demo</div>
