@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 };
 
 // Bewaartermijn gespreksopnames: invullen zodra bevestigd, de regel verschijnt dan automatisch.
-const RECORDING_RETENTION: string | null = null;
+const RECORDING_RETENTION: string | null = "maximaal 60 dagen";
 
 export default function PrivacyPage() {
   return (
