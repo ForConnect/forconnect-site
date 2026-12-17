@@ -1,6 +1,8 @@
 "use client";
 
 import NeuralNet from "@/components/NeuralNet";
+import LegalFooter from "@/components/LegalFooter";
+import FormPrivacyNote from "@/components/FormPrivacyNote";
 
 export default function KappersPage() {
 
@@ -560,6 +562,7 @@ export default function KappersPage() {
                   />
                 </div>
               ))}
+              <FormPrivacyNote color="#94a3b8" />
               <button
                 type="submit"
                 style={{
@@ -598,6 +601,7 @@ export default function KappersPage() {
             Terug naar hoofdpagina
           </a>
         </p>
+        <LegalFooter color="#475569" />
       </footer>
     </main>
   );

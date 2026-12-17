@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 import { Providers } from "./providers";
 import ChatWidget from "./ChatWidget";
@@ -40,23 +39,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="nl" suppressHydrationWarning>
-      <head>
-        {/* Google Ads / Google Tag */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-17907678375"
-          strategy="afterInteractive"
-        />
-        <Script id="google-ads" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'AW-17907678375');
-            gtag('config', 'G-KEV8C2GPZZ');
-          `}
-        </Script>
-      </head>
-
       <body
         className={`${inter.variable} antialiased bg-background text-foreground`}
       >

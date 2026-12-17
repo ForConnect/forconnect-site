@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import ContactForm from "./ContactForm";
 import NeuralNet from "@/components/NeuralNet";
+import LegalFooter from "@/components/LegalFooter";
 
 export const metadata: Metadata = {
   title: "ForConnect voor winkels - AI telefoonassistent",
@@ -671,7 +672,7 @@ export default function WinkelsPage() {
               <p style={{ color: MUTED, fontSize: 13, lineHeight: 1.7, margin: "14px 0 0" }}>
                 24/7 beschikbaar - Actief in Nederland en België
                 <br />
-                &#10003; Actief sinds 2023 &#10003; AVG-proof &#10003; Veilige gegevensverwerking &#10003; 14 dagen
+                &#10003; Actief sinds 2023 &#10003; 14 dagen
                 gratis proberen
               </p>
               <div style={{ display: "flex", gap: 16, marginTop: "auto", paddingTop: 12, fontSize: 14 }}>
@@ -725,7 +726,7 @@ export default function WinkelsPage() {
             <div style={{ color: TEXT, fontWeight: 700, fontSize: 15 }}>ForConnect</div>
             <div>Gemaakt voor winkels in Nederland.</div>
             <div>Actief sinds 2023</div>
-            <div>KVK: 42126595 &middot; {PHONE}</div>
+            <LegalFooter color={MUTED} />
             <div style={{ marginTop: 14 }}>&copy; 2026 ForConnect. Alle rechten voorbehouden.</div>
           </div>
           <div style={{ display: "flex", gap: 14, alignItems: "center", paddingTop: 6 }}>

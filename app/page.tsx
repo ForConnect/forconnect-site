@@ -3,6 +3,8 @@
 import React, { useState } from 'react';
 import Waveform from '@/components/Waveform';
 import NeuralNet from '@/components/NeuralNet';
+import LegalFooter from '@/components/LegalFooter';
+import FormPrivacyNote from '@/components/FormPrivacyNote';
 
 type ContentType = {
   nav: string[];
@@ -227,11 +229,6 @@ export default function HomePage() {
         </header>
 
         <section id="hero" className="relative pt-12 grid md:grid-cols-2 gap-10 items-end">
-          <img
-            src="/avg-seal.png"
-            alt={lang === 'nl' ? 'AVG-conform' : 'GDPR compliant'}
-            className="hidden xl:block pointer-events-none absolute left-1/2 top-[68%] -translate-x-1/2 -translate-y-1/2 h-36 w-auto drop-shadow-[0_0_25px_#00F0FF55]"
-          />
           <div className="space-y-5">
             <div className="inline-flex items-center gap-2 px-3 py-1 border border-gray-700 bg-[#020617]/80 text-xs rounded-full">
               <span className="h-2 w-2 rounded-full bg-[#00F0FF]" />
@@ -541,6 +538,7 @@ export default function HomePage() {
                 <input type="email" name="email" required placeholder={t.form.email} className="w-full p-3 bg-[#0B1220] border border-gray-700 rounded-xl" />
                 <input type="tel" name="phone" placeholder={t.form.phone} className="w-full p-3 bg-[#0B1220] border border-gray-700 rounded-xl" />
                 <textarea name="message" placeholder={t.form.messagePlaceholder} className="w-full p-3 bg-[#0B1220] border border-gray-700 rounded-xl h-24" />
+                <FormPrivacyNote />
                 <button type="submit" className="w-full px-4 py-3 bg-[#00F0FF] text-[#020617] rounded-full font-semibold">{t.form.submit}</button>
                 <div className="relative flex-1 min-h-[200px] rounded-xl overflow-hidden border border-cyan-500/20">
                   <img src="/contact-foto.jpg" alt="Fysiotherapeut in gesprek met patient" className="absolute inset-0 w-full h-full object-cover" />
@@ -594,15 +592,7 @@ export default function HomePage() {
                       <span>{lang === 'nl' ? 'Actief sinds 2023' : 'Active since 2023'}</span>
                     </div>
 
-                    <div className="flex items-center gap-2">
-                      <span className="text-[#00F0FF]">&#x2713;</span>
-                      <span>{lang === 'nl' ? 'AVG-proof' : 'GDPR compliant'}</span>
-                    </div>
 
-                    <div className="flex items-center gap-2">
-                      <span className="text-[#00F0FF]">&#x2713;</span>
-                      <span>{lang === 'nl' ? 'Veilige gegevensverwerking' : 'Secure data processing'}</span>
-                    </div>
 
                     <div className="flex items-center gap-2">
                       <span className="text-[#00F0FF]">&#x2713;</span>
@@ -638,9 +628,7 @@ export default function HomePage() {
               <p className="text-xs text-gray-500 mt-1">
                 Actief sinds 2023
               </p>
-              <p className="text-xs text-gray-500 mt-1">
-                KVK: 42126595 · +31 6 34 48 37 01
-              </p>
+              <LegalFooter color="#6b7280" />
             </div>
             <div className="flex items-center gap-4">
               <a href="/blog" className="hover:text-[#00F0FF] transition">Blog</a>

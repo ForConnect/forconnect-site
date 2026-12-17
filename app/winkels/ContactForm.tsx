@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import FormPrivacyNote from "@/components/FormPrivacyNote";
 
 const CYAN = "#00e5ff";
 const BG = "#0a0f1a";
@@ -68,6 +69,7 @@ export default function ContactForm() {
         placeholder="Bijvoorbeeld: minder gemiste oproepen..."
         style={{ ...INPUT, flex: 1, minHeight: 110, resize: "none", fontFamily: "inherit" }}
       />
+      <FormPrivacyNote color="#94a3b8" />
       <button
         type="submit"
         disabled={status === "sending"}

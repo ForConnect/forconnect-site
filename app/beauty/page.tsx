@@ -1,6 +1,8 @@
 "use client";
 
 import NeuralNet from "@/components/NeuralNet";
+import LegalFooter from "@/components/LegalFooter";
+import FormPrivacyNote from "@/components/FormPrivacyNote";
 
 export default function BeautyPage() {
   const serif = "Georgia, 'Iowan Old Style', 'Times New Roman', serif";
@@ -727,6 +729,7 @@ export default function BeautyPage() {
                     }}
                   />
                 </div>
+                <FormPrivacyNote color={textMuted} />
                 <button
                   type="submit"
                   style={{
@@ -811,8 +814,6 @@ export default function BeautyPage() {
                 </div>
                 {[
                   "Actief sinds 2023",
-                  "AVG-proof",
-                  "Veilige gegevensverwerking",
                   "14 dagen gratis proberen",
                 ].map((item) => (
                   <div key={item} style={{ display: "flex", alignItems: "center", gap: "8px", fontSize: "13px", color: textBody, marginBottom: "6px" }}>
@@ -902,6 +903,7 @@ export default function BeautyPage() {
         }}
       >
         Gemaakt voor beauty salons in Nederland &copy; 2026
+        <LegalFooter color={textMuted} />
       </footer>
     </main>
   );
