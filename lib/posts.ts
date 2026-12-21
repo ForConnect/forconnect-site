@@ -20,6 +20,60 @@ export const SITE_URL = 'https://forconnect.nl';
 
 export const posts: Post[] = [
   {
+    slug: 'goede-voornemens-praktijk-2027',
+    title: 'Goede voornemens voor uw praktijk in 2027: nooit meer een gemiste beller',
+    description:
+      'Begin het nieuwe jaar zonder gemiste telefoontjes. Vijf voornemens voor uw praktijk, en hoe een digitale assistent u helpt ze waar te maken.',
+    date: '2026-12-21',
+    readMinutes: 3,
+    image: '/blog/voornemens-2027.jpg',
+    imageAlt: 'Fysiotherapeut schrijft haar goede voornemens voor 2027 aan de balie, naast een telefoon met de ForConnect assistent',
+    intro: [
+      'Een nieuw jaar is hét moment voor goede voornemens. Meer bewegen, gezonder eten, vroeger naar bed.',
+      'Maar wat als u ook voor uw praktijk een paar voornemens maakt? Hier zijn er vijf, en ze hebben één ding gemeen: ze beginnen bij de telefoon.',
+    ],
+    sections: [
+      {
+        heading: '1. Elke beller krijgt een antwoord',
+        paragraphs: [
+          'Een beller die niemand krijgt, belt vaak de volgende praktijk. Dit jaar neemt iemand altijd op, ook tijdens een behandeling, in de pauze of buiten openingstijd.',
+        ],
+      },
+      {
+        heading: '2. Geen nieuwe patiënt meer mislopen',
+        paragraphs: [
+          'Vooral nieuwe patiënten haken snel af. Wie pijn heeft, wil nu een afspraak. Met een assistent die opneemt en de gegevens noteert, hoort u direct wie er heeft gebeld en waarom.',
+        ],
+      },
+      {
+        heading: '3. Gaatjes in de agenda opvullen',
+        paragraphs: [
+          'Een annulering op het laatste moment is een gemiste kans, tenzij u er op tijd van weet. U ontvangt de annulering direct per e-mail, belt de volgende patiënt van de wachtlijst en de plek is weer gevuld.',
+        ],
+      },
+      {
+        heading: '4. Ongestoord behandelen',
+        paragraphs: [
+          'Uw patiënt op de behandeltafel verdient uw volle aandacht. Dit jaar hoeft u niet meer te kiezen tussen die patiënt en de beller. De rest pakt u rustig op uit uw e-mail.',
+        ],
+      },
+      {
+        heading: '5. Echt vrij zijn als u vrij bent',
+        paragraphs: [
+          'Vakantie, weekend of ziekte: de telefoon blijft bereikbaar. Uw team kan écht vrij zijn, zonder dat patiënten voor een dichte deur staan.',
+        ],
+      },
+      {
+        heading: 'Eén assistent voor al uw voornemens',
+        paragraphs: [
+          'De digitale assistent van ForConnect neemt op wanneer niemand kan opnemen. Ze praat vriendelijk met de beller, beantwoordt vragen, verzamelt de gegevens en stuurt alles per e-mail naar uw praktijk. Zo blijft het persoonlijke contact bij u en uw team.',
+        ],
+      },
+    ],
+    closing:
+      'Begin 2027 zonder gemiste telefoontjes. Neem vrijblijvend contact met ons op, dan regelen wij het.',
+  },
+  {
     slug: 'feestdagen-en-jaarwisseling-telefoon',
     title: 'Feestdagen en jaarwisseling: wie neemt de telefoon op in uw praktijk?',
     description:
