@@ -239,7 +239,7 @@ export default function HomePage() {
               ✓ {lang === 'nl' ? 'Ervaring sinds 2023' : 'Experience since 2023'}
             </div>
             <div className="w-full max-w-[700px] space-y-5">
-            <h1 className="text-4xl lg:text-6xl font-bold tracking-[0.03em] leading-[1.15]">
+            <h1 className="text-4xl lg:text-5xl xl:text-[3.5rem] lg:whitespace-nowrap font-bold tracking-[0.03em] leading-[1.15]">
               {lang === 'nl'
                 ? <>{t.heroTitle.split(' ').slice(0, -1).join(' ')}<br />{t.heroTitle.split(' ').slice(-1)[0]}</>
                 : t.heroTitle}
